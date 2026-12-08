@@ -19821,7 +19821,6 @@ Stacktrace:
 #18 0x73c9f9cabdeb <unknown>
 #19 0x73c9f9d3f4dc <unknown>
 
-[2026-12-06 06:04:35] 未发现按钮或点击失败: Message: 
 Stacktrace:
 #0 0x564f385a187a <unknown>
 #1 0x564f37d8cf75 <unknown>
@@ -19844,7 +19843,6 @@ Stacktrace:
 #18 0x770b5d0abdeb <unknown>
 #19 0x770b5d13f4dc <unknown>
 
-[2026-12-06 19:56:31] 未发现按钮或点击失败: Message: 
 Stacktrace:
 #0 0x5f12e0d8887a <unknown>
 #1 0x5f12e0573f75 <unknown>
@@ -19912,4 +19910,27 @@ Stacktrace:
 #17 0x57ed816de142 <unknown>
 #18 0x76912c0abdeb <unknown>
 #19 0x76912c13f4dc <unknown>
+
+[2026-12-08 23:11:47] 未发现按钮或点击失败: Message: 
+Stacktrace:
+#0 0x56921e6a987a <unknown>
+#1 0x56921de94f75 <unknown>
+#2 0x56921ded62f1 <unknown>
+#3 0x56921ded64e1 <unknown>
+#4 0x56921df14984 <unknown>
+#5 0x56921df13003 <unknown>
+#6 0x56921df12911 <unknown>
+#7 0x56921decd147 <unknown>
+#8 0x56921decc45e <unknown>
+#9 0x56921deccf31 <unknown>
+#10 0x56921e66b1ac <unknown>
+#11 0x56921e6699eb <unknown>
+#12 0x56921e6546d8 <unknown>
+#13 0x56921e66a61a <unknown>
+#14 0x56921e63cfb9 <unknown>
+#15 0x56921e692ff8 <unknown>
+#16 0x56921e693195 <unknown>
+#17 0x56921e6a8142 <unknown>
+#18 0x7cbdd60abdeb <unknown>
+#19 0x7cbdd613f4dc <unknown>
 
